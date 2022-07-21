@@ -1,11 +1,10 @@
 A recording of this tutorial is available on https://jpl.webex.com/recordingservice/sites/jpl/recording/1720da6ceb35103abbfb005056815cc3/playback
 
 # Workflow
-https://lucid.app/documents/view/b6b76449-56cc-4d46-affc-948c4b805939
 
+![DOI creation workflow](https://github.com/NASA-PDS/doi-service/raw/main/docs/assets/DOI_worklow.png)
 
-
-
+(source https://lucid.app/documents/view/b6b76449-56cc-4d46-affc-948c4b805939)
 
 # Editor tutorial
 URL: https://pds-gamma.jpl.nasa.gov/tools/doi-editor
