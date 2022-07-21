@@ -1,3 +1,5 @@
+A recording of this tutorial is available on https://jpl.webex.com/recordingservice/sites/jpl/recording/1720da6ceb35103abbfb005056815cc3/playback
+
 # Workflow
 https://lucid.app/documents/view/b6b76449-56cc-4d46-affc-948c4b805939
 
