@@ -2,7 +2,7 @@ A recording of this tutorial is available on https://jpl.webex.com/recordingserv
 
 # Workflow
 
-![DOI creation workflow](https://github.com/NASA-PDS/doi-service/raw/main/docs/assets/DOI_worklow.png)
+![DOI Workflow (1)](https://user-images.githubusercontent.com/60993872/180312994-c3b2440f-ea3f-40d7-8c89-852a36a9f928.png)
 
 (source https://lucid.app/documents/view/b6b76449-56cc-4d46-affc-948c4b805939)
 
