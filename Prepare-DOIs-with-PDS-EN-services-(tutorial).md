@@ -1,0 +1,45 @@
+# Workflow
+https://lucid.app/documents/view/b6b76449-56cc-4d46-affc-948c4b805939
+
+
+
+
+
+# Editor tutorial
+URL: https://pds-gamma.jpl.nasa.gov/tools/doi-editor
+
+## Reserve
+Before the data is published, reserve using livid: `urn:nasa:pds:insight_cameras::53.0` and title
+
+Get a DOI
+
+## Update and submit for release
+
+Prepare the PDS4 label
+
+Edit the label locally
+
+Update:
+* Lidvid
+* Doi
+* Title
+
+
+Upload the label from the URL it is published from,for example: https://pds.nasa.gov/data/pds4/test-data/registry/doi/bundle_doi_test.xml
+
+Status is “in review”
+
+## Review
+
+A daily email will be sent to PDS ENG operators with the list of DOIs in review status.
+
+The PDS ENG operator verifies that the DOI is ready for publication and releases it.
+
+## Citation
+
+The status of the DOI becomes ‘findable’, and becomes visible in:
+https://pds.nasa.gov/tools/doi
+
+Or datacite.org
+https://search.datacite.org/works
+
