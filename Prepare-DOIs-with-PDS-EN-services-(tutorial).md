@@ -11,7 +11,8 @@ URL: https://pds-gamma.jpl.nasa.gov/tools/doi-editor
 ## Reserve
 Before the data is published, reserve using livid: `urn:nasa:pds:insight_cameras::53.0` and title
 
-Get a DOI
+Get the DOI for the reserved product.
+
 
 ## Update and submit for release
 
