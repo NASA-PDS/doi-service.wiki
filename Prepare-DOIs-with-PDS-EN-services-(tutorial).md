@@ -10,7 +10,11 @@ A recording of this tutorial is available on https://jpl.webex.com/recordingserv
 URL: https://pds-gamma.jpl.nasa.gov/tools/doi-editor
 
 ## Reserve
-Before the data is published, reserve using livid: `urn:nasa:pds:insight_cameras::53.0` and title
+Before the data is published, reserve using livid: `urn:nasa:pds:insight_cameras::53.0` for example.
+
+Download and update the proposed Excel spreadsheet.
+
+Upload it back in this form and submit.
 
 Get the DOI for the reserved product.
 
@@ -27,7 +31,11 @@ Update:
 * Title
 
 
-Upload the label from the URL it is published from,for example: https://pds.nasa.gov/data/pds4/test-data/registry/doi/bundle_doi_test.xml
+Upload the label from the URL it is published from, for example: https://pds.nasa.gov/data/pds4/test-data/registry/doi/bundle_doi_test.xml
+
+Edit the automatically generated DOI metadata as needed.
+
+Save to update later or Submit for review.
 
 Status is “in review”
 
