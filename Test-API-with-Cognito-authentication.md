@@ -40,7 +40,6 @@ complete the section:
 ## Test a request with the token:
 
 
-    `curl --request POST 'http://0.0.0.0:8085/PDS_APIs/pds_doi_api/0.2/dois?action=update&url=http://dfdf&submitter=loubrieu@jpl.nasa.gov&node=ENG' \`
-`--header 'Authorization: Bearer <the token string>'`
+    `curl --request POST 'http://0.0.0.0:8085/PDS_APIs/pds_doi_api/0.2/dois?action=update&url=http://dfdf&submitter=loubrieu@jpl.nasa.gov&node=ENG' --header 'Authorization: Bearer <the token string>'`
 
  
